@@ -9,10 +9,10 @@ export default function About() {
       <div className="container">
         <div className="section-header">
           <div className="section-eyebrow">01 / Focus Areas</div>
-          <h2 className="section-title">What I Build</h2>
+          <h2 className="section-title">Core Strengths</h2>
           <p className="section-subtitle">
-            I combine data science fundamentals with full-stack engineering to take ideas from
-            research prototypes to tested, containerized web applications.
+            Applying foundational programming, full-stack web technologies, and AI prompt
+            engineering to practical software projects.
           </p>
         </div>
 

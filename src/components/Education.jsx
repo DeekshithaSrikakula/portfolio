@@ -7,7 +7,7 @@ export default function Education() {
       <div className="container">
         <div className="section-header">
           <div className="section-eyebrow">05 / Background</div>
-          <h2 className="section-title">Education &amp; Credentials</h2>
+          <h2 className="section-title">Education &amp; Certifications</h2>
         </div>
 
         <div className="edu-grid">
@@ -31,7 +31,7 @@ export default function Education() {
           <div>
             <h3 className="timeline-heading">
               <Award size={20} style={{ color: 'var(--accent)' }} />
-              <span>Competitions &amp; Certifications</span>
+              <span>Certifications</span>
             </h3>
             <div className="timeline">
               {credentials.map((item) => (

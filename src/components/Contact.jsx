@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Check, Copy, Github, Globe, Linkedin, Mail, MapPin, Phone } from 'lucide-react';
+import { Check, Copy, Github, Linkedin, Mail, MapPin, Phone } from 'lucide-react';
 import { profile } from '../data/portfolioData';
 
 export default function Contact() {
@@ -23,8 +23,8 @@ export default function Contact() {
             <div className="section-eyebrow">06 / Get In Touch</div>
             <h2 className="section-title">Let&apos;s Connect</h2>
             <p className="section-subtitle">
-              Seeking opportunities to contribute and grow as a Software Development Engineer or
-              Applied AI/ML Engineer. Reach out directly via email, phone, LinkedIn, or GitHub.
+              Seeking an opportunity to learn and grow as a Software Development Engineer. Reach out
+              directly via email, phone, LinkedIn, or GitHub.
             </p>
             <div className="contact-meta">
               <span className="contact-meta-item">
@@ -37,10 +37,6 @@ export default function Contact() {
                   <span>{profile.phone}</span>
                 </a>
               )}
-              <span className="contact-meta-item">
-                <Globe size={15} />
-                <span>{profile.languages.join(' · ')}</span>
-              </span>
             </div>
           </div>
 
