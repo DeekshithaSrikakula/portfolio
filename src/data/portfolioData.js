@@ -225,21 +225,21 @@ export const credentials = [
   {
     title: 'Python for Data Science',
     issuer: 'Kaggle',
-    period: 'Certification',
+    credentialUrl: '',
   },
   {
     title: 'Pandas for Data Analysis',
     issuer: 'Kaggle',
-    period: 'Certification',
+    credentialUrl: '',
   },
   {
     title: 'Oracle Cloud Infrastructure AI Foundations Associate',
     issuer: 'Oracle',
-    period: 'Certification',
+    credentialUrl: '',
   },
   {
     title: 'Databricks Fundamentals',
     issuer: 'Databricks',
-    period: 'Certification',
+    credentialUrl: '',
   },
 ];

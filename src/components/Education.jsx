@@ -1,4 +1,4 @@
-import { Award, GraduationCap } from 'lucide-react';
+import { Award, ExternalLink, GraduationCap } from 'lucide-react';
 import { credentials, education } from '../data/portfolioData';
 
 export default function Education() {
@@ -38,7 +38,18 @@ export default function Education() {
                 <div key={item.title} className="timeline-item">
                   <div className="timeline-title">{item.title}</div>
                   <div className="timeline-org">{item.issuer}</div>
-                  <div className="timeline-meta">{item.period}</div>
+                  {item.credentialUrl && (
+                    <a
+                      href={item.credentialUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="project-link"
+                      style={{ marginTop: '0.6rem', display: 'inline-flex' }}
+                    >
+                      <ExternalLink size={14} />
+                      <span>View Credential</span>
+                    </a>
+                  )}
                 </div>
               ))}
             </div>
