@@ -1,7 +1,15 @@
-import { Github } from 'lucide-react';
-import { projects } from '../data/portfolioData';
+import { useState } from 'react';
+import { Github, PlayCircle } from 'lucide-react';
+import { projectCategories, projects } from '../data/portfolioData';
 
 export default function Projects() {
+  const [activeCategory, setActiveCategory] = useState('All');
+
+  const filteredProjects =
+    activeCategory === 'All'
+      ? projects
+      : projects.filter((project) => project.categories.includes(activeCategory));
+
   return (
     <section id="projects" className="section">
       <div className="container">
@@ -9,17 +17,39 @@ export default function Projects() {
           <div className="section-eyebrow">04 / Projects</div>
           <h2 className="section-title">Featured Projects</h2>
           <p className="section-subtitle">
-            Full-stack web and AI-powered applications built with React, FastAPI, Node.js,
-            Express.js, SQLite, and MongoDB.
+            All major full-stack, AI/ML, and FastAPI builds across my resume and GitHub
+            repositories.
           </p>
         </div>
 
+        <div className="filter-bar" role="tablist" aria-label="Filter projects by category">
+          {projectCategories.map((category) => {
+            const count =
+              category === 'All'
+                ? projects.length
+                : projects.filter((p) => p.categories.includes(category)).length;
+            return (
+              <button
+                key={category}
+                type="button"
+                role="tab"
+                aria-selected={activeCategory === category}
+                className={`filter-btn ${activeCategory === category ? 'active' : ''}`}
+                onClick={() => setActiveCategory(category)}
+              >
+                {category} ({count})
+              </button>
+            );
+          })}
+        </div>
+
         <div className="projects-grid">
-          {projects.map((project) => (
+          {filteredProjects.map((project) => (
             <article key={project.id} className="glass-card project-card">
               <div>
                 <div className="project-top">
                   <span className="project-badge">{project.badge}</span>
+                  <span className="project-year">{project.year}</span>
                 </div>
 
                 <h3 className="project-title">{project.title}</h3>
@@ -50,8 +80,20 @@ export default function Projects() {
                     className="project-link"
                   >
                     <Github size={15} />
-                    <span>GitHub Repository</span>
+                    <span>Source Code</span>
                   </a>
+
+                  {project.demoUrl && (
+                    <a
+                      href={project.demoUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="project-link"
+                    >
+                      <PlayCircle size={15} />
+                      <span>{project.demoLabel || 'Live Demo'}</span>
+                    </a>
+                  )}
                 </div>
               </div>
             </article>

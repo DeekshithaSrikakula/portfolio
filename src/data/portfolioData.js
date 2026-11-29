@@ -5,7 +5,7 @@ export const profile = {
   role: 'B.Tech CSE (Data Science) · Aspiring Software Development Engineer',
   availability: 'Seeking Software Development Engineer Opportunities · 2023–2027',
   location: 'Nandyal',
-  bio: 'B.Tech student in Computer Science and Engineering (Data Science) with foundational knowledge of Python, Java, SQL, and web technologies. Interested in software development and problem-solving, eager to apply technical skills to practical projects and grow as a Software Development Engineer.',
+  bio: 'B.Tech student in Computer Science and Engineering (Data Science) and former AI & Prompt Engineering Intern at Swecha & Viswam AI. I build full-stack web platforms, FastAPI microservices, and AI-powered applications.',
   photo: '/profile.jpg',
   email: 'deekshithasrikakula12@gmail.com',
   phone: '+91 8106568458',
@@ -17,7 +17,7 @@ export const profile = {
   },
   highlights: [
     { value: '6 Months', label: 'AI Intern · Swecha & Viswam AI' },
-    { value: '2 Projects', label: 'Elevora & TransitIQ' },
+    { value: '7 Projects', label: 'Full-Stack, AI & FastAPI' },
     { value: '4 Certifications', label: 'Oracle, Databricks & Kaggle' },
     { value: '6.91 / 10', label: 'B.Tech CSE (Data Science) CGPA' },
   ],
@@ -35,9 +35,9 @@ export const focusAreas = [
       'Developing REST APIs and real-time services using FastAPI, Node.js, Express.js, WebSockets, SQLite, and MongoDB.',
   },
   {
-    title: 'AI Workflows & Problem-Solving',
+    title: 'Applied AI & Problem-Solving',
     description:
-      'Applying Python, Java, C, SQL, OOP, DBMS, and prompt engineering to practical software and multilingual LLM tasks.',
+      'Applying Python, Java, C, SQL, OOP, DBMS, RAG workflows, and prompt engineering to practical software and multilingual LLM tasks.',
   },
 ];
 
@@ -94,12 +94,16 @@ export const skillGroups = [
   },
 ];
 
+export const projectCategories = ['All', 'Full-Stack', 'AI & ML', 'APIs & Systems'];
+
 export const projects = [
   {
     id: 'elevora',
     title: 'ELEVORA',
     subtitle: 'AI-Powered Resume and Career Development Platform',
     badge: 'Full-Stack · AI',
+    year: '2026',
+    categories: ['Full-Stack', 'AI & ML'],
     summary:
       'Developed a full-stack career-readiness platform using React, FastAPI and SQLite, integrating resume building, ATS evaluation, job-skill matching and personalized learning roadmaps.',
     highlights: [
@@ -114,13 +118,97 @@ export const projects = [
     title: 'TRANSITIQ',
     subtitle: 'Real-Time Urban Transit and Fleet Tracking System',
     badge: 'Full-Stack · Real-Time',
+    year: '2026',
+    categories: ['Full-Stack'],
     summary:
       'Developed a full-stack transit platform using React, Node.js, Express and MongoDB, with separate portals for passengers, drivers and operators.',
     highlights: [
       'Implemented real-time driver location broadcasting using WebSockets, passenger bus tracking and operator fleet monitoring, with MongoDB Atlas and local JSON fallback storage.',
     ],
-    stack: ['React', 'Node.js', 'Express.js', 'MongoDB', 'WebSockets'],
+    stack: ['React', 'Node.js', 'Express.js', 'MongoDB', 'WebSockets', 'Leaflet'],
     githubUrl: 'https://github.com/DeekshithaSrikakula/transit_iq',
+  },
+  {
+    id: 'inclusive-connect',
+    title: 'InclusiveConnect',
+    subtitle: 'Workplace Communication & Accessibility Platform',
+    badge: 'SAP Hackfest 2026',
+    year: '2026',
+    categories: ['Full-Stack', 'AI & ML'],
+    summary:
+      'Multi-organization platform that converts complex corporate policies into plain-language bullet points, regional translations, and audio playback with HR acknowledgment tracking.',
+    highlights: [
+      'Built multi-tenant organization onboarding, JWT role-based auth, and compliance tracking dashboards.',
+      'Integrated Gemini AI to simplify dense workplace policies into accessible multilingual summaries.',
+    ],
+    stack: ['React', 'Node.js', 'Express.js', 'MongoDB', 'Gemini AI', 'JWT'],
+    githubUrl: 'https://github.com/DeekshithaSrikakula/InclusiveConnect',
+  },
+  {
+    id: 'lpdg-gateway-triage',
+    title: 'LPDG Smart Meter Gateway Triage',
+    subtitle: 'Telemetry Anomaly Ranking Service',
+    badge: 'LPDG Challenge 2026',
+    year: '2026',
+    categories: ['APIs & Systems', 'AI & ML'],
+    summary:
+      'Production-ready FastAPI service prioritizing up to 15 weekly field engineering dispatches across ~320 radio telemetry gateways to prevent unread meter losses.',
+    highlights: [
+      'Separated pluggable ranking logic from the REST service layer with full OpenAPI / Swagger documentation.',
+      'Verified through unit, API contract, input validation, regression, and E2E integration tests.',
+    ],
+    stack: ['Python', 'FastAPI', 'Pydantic', 'OpenAPI', 'Pytest'],
+    githubUrl: 'https://github.com/DeekshithaSrikakula/LPDG-Innovation-Challenge-2026',
+    demoUrl: 'https://drive.google.com/file/d/1ULQ1VtybiqGk240grDYlGRacfi1vHlDL/view?usp=drive_link',
+    demoLabel: 'Walkthrough',
+  },
+  {
+    id: 'resumeforge-ai',
+    title: 'ResumeForge AI Pro',
+    subtitle: 'Twin-Pane Resume Studio & ATS Optimizer',
+    badge: 'Python & Streamlit',
+    year: '2026',
+    categories: ['AI & ML', 'Full-Stack'],
+    summary:
+      'Overleaf-inspired multilingual resume editor featuring a live HTML/LaTeX preview studio, guided AI assistant, and ATS keyword density auditing.',
+    highlights: [
+      'Built real-time completeness scoring, action-verb auditing, and instant template switching.',
+      'Configured with Docker support, automated tests, Ruff linting, and CI pipelines.',
+    ],
+    stack: ['Python', 'Streamlit', 'Docker', 'LaTeX', 'CI/CD'],
+    githubUrl: 'https://github.com/DeekshithaSrikakula/resumeforge-ai',
+  },
+  {
+    id: 'lightweight-rag',
+    title: 'Lightweight RAG Engine',
+    subtitle: 'Local-First Document Q&A Pipeline',
+    badge: 'Dockerized RAG',
+    year: '2026',
+    categories: ['AI & ML', 'APIs & Systems'],
+    summary:
+      'Containerized Retrieval-Augmented Generation service that extracts structured text from PDFs and runs local LLM inference without external cloud lock-in.',
+    highlights: [
+      'Combined PyMuPDF4LLM document parsing with llama-cpp-python and Hugging Face model loading.',
+      'Exposed async FastAPI + Uvicorn endpoints orchestrated via Docker Compose.',
+    ],
+    stack: ['Python', 'FastAPI', 'llama-cpp-python', 'PyMuPDF4LLM', 'Docker'],
+    githubUrl: 'https://github.com/DeekshithaSrikakula/lightweight-rag',
+  },
+  {
+    id: 'civic-pulse',
+    title: 'CivicPulse',
+    subtitle: 'Civic Issue Reporting & Tracking Portal',
+    badge: 'Web Application',
+    year: '2026',
+    categories: ['Full-Stack', 'APIs & Systems'],
+    summary:
+      'Multi-page civic engagement app enabling citizens to submit, categorize, and track local infrastructure issues backed by database storage and test coverage.',
+    highlights: [
+      'Designed modular multi-page Python/Streamlit views with structured utility and database layers.',
+      'Included automated test suites, architecture specs, and user documentation.',
+    ],
+    stack: ['Python', 'Streamlit', 'SQLite', 'Pytest'],
+    githubUrl: 'https://github.com/DeekshithaSrikakula/civic_pulse',
   },
 ];
 
